@@ -1,0 +1,11 @@
+{
+  "name": "DataStoreRetryBudgetExample",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "DataRetry": {
+        "$path": "src"
+      }
+    }
+  }
+}
